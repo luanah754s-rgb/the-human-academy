@@ -504,7 +504,6 @@
       quizIndex += 1;
       quizSelected = -1;
       quizAnswered = false;
-      quizIndex = chosen;
       render();
     } else if (action === "finish-quiz") registerResult(button.dataset.subject,button.dataset.score);
     else if (action === "mastery") {
